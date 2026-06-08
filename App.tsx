@@ -202,7 +202,7 @@ export default function App() {
 
           {/* Simple branding or instructions for users */}
           <View style={styles.footerBranding}>
-            <ActivityIndicator color="#6366f1" size="small" style={{ marginBottom: 8 }} />
+            <ActivityIndicator color="#6366f1" size="small" style={styles.footerLoader} />
             <Text style={styles.footerText}>Kiosk mode active. Awaiting input commands...</Text>
           </View>
         </View>
@@ -523,6 +523,9 @@ const styles = StyleSheet.create({
     justifyContent: 'flex-end',
     alignItems: 'center',
     marginBottom: 24,
+  },
+  footerLoader: {
+    marginBottom: 8,
   },
   footerText: {
     color: '#475569',
